@@ -47,7 +47,7 @@
     "eslint": "^8.35.0",
     "eslint-plugin-react": "^7.32.2",
     "jsdom": "^22.1.0",
-    "terser": "^5.31.2",
+    "terser": "^5.51.4",
     "typescript": "^5.5.2",
     "vite": "^4.3.9",
     "vitest": "^0.32.2"
