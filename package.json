@@ -22,7 +22,7 @@
     "@ionic/react-router": "^7.0.0",
     "@types/react-router": "^5.1.20",
     "@types/react-router-dom": "^5.3.3",
-    "firebase": "^10.12.2",
+    "firebase": "^13.5.1",
     "ionicons": "^7.0.0",
     "qrcode": "^1.5.3",
     "react": "19.1.4",
@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@capacitor/cli": "5.5.0",
-    "@firebase/rules-unit-testing": "^3.0.3",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@ionic/react": "^7.0.0",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^14.0.0",
